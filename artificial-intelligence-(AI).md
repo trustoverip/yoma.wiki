@@ -1,5 +1,5 @@
 # Definition
-A non-human [actor](https://github.com/trustoverip/essiflab-terms/blob/df781941398ce391822d74fba4e49b966ed8e366/docs/terms/actor.md) which executes machine-readable rules or performs [transactions](https://github.com/trustoverip/essiflab-terms/blob/df781941398ce391822d74fba4e49b966ed8e366/docs/terms/transaction.md) in order to achieve [objectives](https://github.com/trustoverip/essiflab-terms/blob/df781941398ce391822d74fba4e49b966ed8e366/docs/terms/objective.md) of a [party](https://github.com/trustoverip/essiflab-terms/blob/df781941398ce391822d74fba4e49b966ed8e366/docs/terms/party.md) for which it is an [agent](https://github.com/trustoverip/essiflab-terms/blob/df781941398ce391822d74fba4e49b966ed8e366/docs/terms/agent.md). 
+A non-human [actor](actor@essiflab) which executes machine-readable rules or performs [transactions](transaction@essiflab) in order to achieve [objectives](objective@essiflab) of a [party](party@essiflab) for which it is an [agent](agent@essiflab). 
 
 # Purpose
 The ability to distinguish between human and non-human [actors](https://github.com/trustoverip/essiflab-terms/blob/df781941398ce391822d74fba4e49b966ed8e366/docs/terms/actor.md) is important in order to identify clearly the trust requirements associated with automation, otherwise the requirements for self-sovereignty and youth agency cannot be fulfilled.
@@ -14,6 +14,3 @@ A non-human actor which takes on human characteristics, for example it exhibits 
 * image recognition
 
 # Related concepts
-
-# Tags
-#yoma
