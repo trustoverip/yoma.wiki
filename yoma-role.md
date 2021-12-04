@@ -15,3 +15,5 @@ The rights and duties associated with the yoma role are defined in the (x)[YR](h
 ## Related Terms
 * [yoma member](https://trustoverip.github.io/yoma/glossary.html#yoma-member)
 * [yoma community](https://trustoverip.github.io/yoma/glossary.html#yoma-community)
+
+## Tags
