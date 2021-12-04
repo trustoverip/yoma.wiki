@@ -14,3 +14,5 @@ Distinguish the [objectives](https://trustoverip.github.io/essiflab/glossary.htm
 ## Related Terms
 * [yoma community](https://trustoverip.github.io/essiflab/glossary.html#yoma-community)
 * [yoma member](https://trustoverip.github.io/essiflab/glossary.html#yoma-member)
+
+## Tags
