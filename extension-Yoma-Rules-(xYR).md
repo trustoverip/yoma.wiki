@@ -8,7 +8,7 @@ Enables innovation at the edge, diversity and inclusion
 The rules are defined by a different [governing authority](https://trustoverip.github.io/toip/glossary.html#governing-authority) and may only apply to a specific Yoma [community](https://trustoverip.github.io/essiflab/glossary.html#community) 
 
 ## Examples
-A [governance framework] (https://trustoverip.github.io/gswg/glossary.html#governance-framework) for a type of [token](https://trustoverip.github.io/yoma/glossary.html#token) that is used on the [Yoma platform](https://trustoverip.github.io/yoma/glossary.html#yoma-platform)
+A [governance framework](https://trustoverip.github.io/gswg/glossary.html#governance-framework) for a type of [token](https://trustoverip.github.io/yoma/glossary.html#token) that is used on the [Yoma platform](https://trustoverip.github.io/yoma/glossary.html#yoma-platform)
 Enhanced privacy rules related to a specific type of [digital data](https://trustoverip.github.io/essiflab/glossary.html#digital-data)
 
 ## Related Terms
