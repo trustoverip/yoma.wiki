@@ -1,2 +1,0 @@
-## Definition
-The set of Things including hardware and software components that are used by other Entities in the ecosystem to interact, the [Yoma Ecosystem Governance Authority](yoma-ecosystem-governance-authority), the Yoma Verified Registry, and the Yoma Governance Framework. 
