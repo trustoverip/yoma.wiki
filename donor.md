@@ -17,4 +17,3 @@ Distinguish parties that are _indirect_ suppliers to the Yoma platform and the Y
 ## Related Concepts
 
 ## Tags
-#yoma
