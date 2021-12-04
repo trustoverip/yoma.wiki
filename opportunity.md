@@ -1,11 +1,11 @@
 ## Description
-A kind of [action](https://github.com/trustoverip/essiflab-terms/blob/df781941398ce391822d74fba4e49b966ed8e366/docs/terms/action.md) labelled as a challenge, impact task or education course which is listed on the Yoma platform by an opportunity provider so that youth participants can realize their [objectives](https://github.com/trustoverip/essiflab-terms/blob/df781941398ce391822d74fba4e49b966ed8e366/docs/terms/objective.md).
+A kind of [action](https://trustoverip.github.io/essiflab/glossary.html#action) labelled as a challenge, [impact task](https://trustoverip.github.io/yoma/glossary.html#impact-task) or education course which is listed on the [Yoma platform](https://trustoverip.github.io/yoma/glossary.html#yoma-platform) by an opportunity provider so that youth participants can realize their [objectives](https://trustoverip.github.io/essiflab/glossary.html#objective)
 
 ## Purpose
-One of 3 core features of the Yoma platform alongside marketplace and [digital CV](https://github.com/trustoverip/yoma-gf-terms/wiki/digital-CV). Opportunities are the core mechanism by which the Yoma value of personal self-development is operationalized on the Yoma platform.
+One of 3 core features of the [Yoma platform](https://trustoverip.github.io/yoma/glossary.html#yoma-platform) by an opportunity provider so that youth participants can realize their [objectives](https://trustoverip.github.io/essiflab/glossary.html#objective) alongside [marketplace](https://trustoverip.github.io/yoma/glossary.html#marketplace) and [digital CV](https://trustoverip.github.io/yoma/glossary.html#digital-CV). Opportunities are the core mechanism by which the Yoma value of personal self-development is operationalized on the [Yoma platform](https://trustoverip.github.io/yoma/glossary.html#yoma-platform).
 
 ## Criterion
-Opportunities are listed on the Yoma platform, and must at least be available to Yoma members performing the Yoma role of youth participant.
+Opportunities are listed on the [Yoma platform](https://trustoverip.github.io/yoma/glossary.html#yoma-platform), and must at least be available to [Yoma members](https://trustoverip.github.io/yoma/glossary.html#yoma-member) performing the Yoma role of [youth participant](https://trustoverip.github.io/yoma/glossary.html#youth-participant).
 
 ## Examples
 * an education opportunity
@@ -14,11 +14,12 @@ Opportunities are listed on the Yoma platform, and must at least be available to
 * a job advertisement
 
 ## Related Terms
-* opportunity provider
-* education opportunity
-* employment opportunity
-* impact task
+* [opportunity](https://trustoverip.github.io/yoma/glossary.html#opportunity) 
+* [opportunity provider](https://trustoverip.github.io/yoma/glossary.html#opportunity-provider) 
+* [employment opportunity](https://trustoverip.github.io/yoma/glossary.html#employment-opportunity) 
+* [education opportunity](https://trustoverip.github.io/yoma/glossary.html#education-opportunity)
+* [impact task](https://trustoverip.github.io/yoma/glossary.html#impact-task) 
 
 ## Tags
-#yoma
+
 
