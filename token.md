@@ -1,4 +1,4 @@
-## Description
+## Definition
 Digital assets which represent monetary, social, environmental, governance or other economic value and which can be exchanged by actors through transactions on the [Yoma platform](https://trustoverip.github.io/yoma/glossary.html#yoma-platform).
 
 ## Purpose
