@@ -1,5 +1,5 @@
 # Definition
-A non-human [actor](https://trustoverip.github.io/essiflab/glossary.html#actor) which executes machine-readable rules or performs [transactions](https://trustoverip.github.io/essiflab/glossary.html#transaction) in order to achieve [objectives](https://trustoverip.github.io/essiflab/glossary.html#objective) of a [party](https://trustoverip.github.io/essiflab/glossary.html#party) for which it is an [agent](https://trustoverip.github.io/essiflab/glossary.html#agent). 
+A non-human [actor](actor@essiflab) which executes machine-readable rules or performs [transactions](https://trustoverip.github.io/essiflab/glossary.html#transaction) in order to achieve [objectives](https://trustoverip.github.io/essiflab/glossary.html#objective) of a [party](https://trustoverip.github.io/essiflab/glossary.html#party) for which it is an [agent](https://trustoverip.github.io/essiflab/glossary.html#agent). 
 
 # Purpose
 The ability to distinguish between human and non-human [actors](https://trustoverip.github.io/essiflab/glossary.html#actor) is important in order to identify clearly the trust requirements associated with automation, otherwise the requirements for self-sovereignty and youth agency cannot be fulfilled.
