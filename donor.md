@@ -4,8 +4,6 @@ A Yoma role fufilled by any Yoma member who 1) has the [objective](https://trust
 ## Purpose
 Distinguish parties that are _indirect_ suppliers to the Yoma platform and the Yoma community as opposed to direct suppliers such as opportunity providers and technology providers.  In order to uphold the yoma value of fairness and inclusion, this yoma role cannot be the only qualification for admission to the Yoma community.
 
-## Criterion
-
 ## Examples
 * private donors
 * foundations
