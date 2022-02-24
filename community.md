@@ -1,2 +1,2 @@
 ## See
-See eSSIF-Lab's definition of [community](community@essiflab).
+[community](community@essiflab) in the **#essiflab** glossary [here](https://trustoverip.github.io/essiflab/glossary#community).
