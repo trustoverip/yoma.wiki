@@ -3,3 +3,6 @@ A [yoma role](https://trustoverip.github.io/yoma/glossary#yoma_role) that is ful
 
 ## See
 [governing authority](governing_authority@essiflab) in the **#essiflab** glossary [here](https://trustoverip.github.io/essiflab/glossary#governing_authority).
+
+## Tags
+#essiflab
