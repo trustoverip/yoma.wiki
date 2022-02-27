@@ -1,4 +1,4 @@
-## Description
+## Definition
 A job or employment offer with a contract and at least minimum wage payment that is listed on the Yoma platform and which adds work experience in the form of [digital data](https://trustoverip.github.io/essiflab/glossary.html#digital-data) to a [digital CV](https://trustoverip.github.io/yoma/glossary.html#digital-CV).
 
 ## Purpose
