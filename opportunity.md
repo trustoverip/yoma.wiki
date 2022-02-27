@@ -1,4 +1,4 @@
-## Description
+## Definition
 A kind of [action](https://trustoverip.github.io/essiflab/glossary.html#action) labelled as a challenge, [impact task](https://trustoverip.github.io/yoma/glossary.html#impact-task) or education course which is listed on the [Yoma platform](https://trustoverip.github.io/yoma/glossary.html#yoma-platform) by an opportunity provider so that youth participants can realize their [objectives](https://trustoverip.github.io/essiflab/glossary.html#objective)
 
 ## Purpose
