@@ -1,4 +1,4 @@
-## Description
+## Definition
 A Yoma role that is fulfilled by any [Yoma member](https://trustoverip.github.io/yoma/glossary.html#yoma-member) that provides technology services to the  [Yoma platform operator](https://trustoverip.github.io/yoma/glossary.html#yoma-platform-operator).
 
 ## Purpose
