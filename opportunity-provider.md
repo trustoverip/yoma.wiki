@@ -1,4 +1,4 @@
-## Description
+## Definition
 A Yoma role that is fulfilled by any [Yoma member](https://trustoverip.github.io/yoma/glossary.html#yoma-member) that recruits [youth participants](https://trustoverip.github.io/yoma/glossary.html#youth-participant) to undertake their [opportunities](https://trustoverip.github.io/yoma/glossary.html#opportunity).
 
 ## Purpose
