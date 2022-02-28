@@ -2,7 +2,7 @@
 A slang word meaning excellent, exemplary or very good
 
 ## Purpose
-Alignment with the generation Z (GenZ) culture of [youth participants](https://trustoverip.github.io/yoma/glossary#youth_participant).
+Having a community-specific term for expressing excellence, that is universally used within the YOMA community, and helps them recognize one another.
 
 ## Criterion
 Subjective assessment of the quality of a particular [entity](https://trustoverip.github.io/essiflab/glossary#entity), e.g. [action](https://trustoverip.github.io/essiflab/glossary#action) or [actor](https://trustoverip.github.io/essiflab/glossary#actor)
@@ -14,6 +14,9 @@ Subjective assessment of the quality of a particular [entity](https://trustoveri
 
 ## Related Terms
 * [youth participants](https://trustoverip.github.io/yoma/glossary#youth_participant)
+
+## Note
+Alignment with the generation Z (GenZ) culture of [youth participants](https://trustoverip.github.io/yoma/glossary#youth_participant).
 
 ## Tags
 #ctwg
