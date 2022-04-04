@@ -15,7 +15,7 @@ Subjective assessment of the quality of a particular [entity](https://trustoveri
 ## Related Terms
 * [youth participants](https://trustoverip.github.io/yoma/glossary#youth_participant)
 
-## Note
+## Notes
 Alignment with the generation Z (GenZ) culture of [youth participants](https://trustoverip.github.io/yoma/glossary#youth_participant).
 
 ## Tags
